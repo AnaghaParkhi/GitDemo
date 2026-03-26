@@ -7,7 +7,7 @@ A quick and practical Git cheat sheet tailored for **Data Engineers, Analysts, a
 ## ⚙️ Configuring Git
 
 Set up your identity (required before commits):
-
+git 
 ```bash
 git config --global user.name "Your Name"
 git config --global user.email "your-email@example.com"
@@ -172,6 +172,6 @@ Give this repo a ⭐ and share with others!
 ---
 
 ### 👤Author
-Created by: AnaghaParkhiIncluded
+Created by: Anagha Parkhi
 Passionate about Data Engineering, Cloud, and Analytics
 ## License
