@@ -172,6 +172,6 @@ Give this repo a ⭐ and share with others!
 ---
 
 ### 👤Author
-Created by: Anagha Parkhi
-Passionate about Data Engineering, Cloud, and Analytics
-## License
+Created by: Anagha Parkhi   
+Passionate about Data Engineering, Cloud, and Analytics  
+
